@@ -3,7 +3,7 @@
 
 package:
   name: r-pscl
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8085ffd1987804793ba44637165fba3e6805aa2f6457f0692b6e641658fe6efe
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
